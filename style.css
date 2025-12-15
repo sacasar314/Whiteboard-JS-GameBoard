@@ -1,0 +1,35 @@
+body {
+    font-family: system-ui, sans-serif;
+    text-align: center;
+    background: #f0f8ff;;
+}
+
+#game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    gap: 10px;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.card {
+    background-color: #4a90e2;
+    color: transparent;
+    font-size: 2rem;
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.3s, transform 0.4s;
+}
+
+.card.flipped, .card.matched {
+    background-color: #50e3c2;
+    color: #fff;
+    cursor: default;
+    transform: rotateY(180deg);
+}
